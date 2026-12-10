@@ -1,0 +1,202 @@
+{
+  "tax_year": 2026,
+  "source": "IRS Rev. Proc. 2025-32; P.L. 119-21; IRS Notice 2025-67; SSA 2026 contribution base",
+  "standard_deduction": {
+    "single": 16100,
+    "mfj": 32200,
+    "hoh": 24150
+  },
+  "additional_standard_deduction_65_or_blind": {
+    "single": 2050,
+    "hoh": 2050,
+    "mfj": 1650
+  },
+  "senior_deduction": {
+    "amount": 6000,
+    "phaseout_starts": {
+      "single": 75000,
+      "hoh": 75000,
+      "mfj": 150000
+    },
+    "note": "P.L. 119-21 sec. 70103, tax years 2025-2028"
+  },
+  "brackets": {
+    "single": [
+      {
+        "over": 0,
+        "up_to": 12400,
+        "rate": 0.1
+      },
+      {
+        "over": 12400,
+        "up_to": 50400,
+        "rate": 0.12
+      },
+      {
+        "over": 50400,
+        "up_to": 105700,
+        "rate": 0.22
+      },
+      {
+        "over": 105700,
+        "up_to": 201775,
+        "rate": 0.24
+      },
+      {
+        "over": 201775,
+        "up_to": 256225,
+        "rate": 0.32
+      },
+      {
+        "over": 256225,
+        "up_to": 640600,
+        "rate": 0.35
+      },
+      {
+        "over": 640600,
+        "up_to": null,
+        "rate": 0.37
+      }
+    ],
+    "married_filing_jointly": [
+      {
+        "over": 0,
+        "up_to": 24800,
+        "rate": 0.1
+      },
+      {
+        "over": 24800,
+        "up_to": 100800,
+        "rate": 0.12
+      },
+      {
+        "over": 100800,
+        "up_to": 211400,
+        "rate": 0.22
+      },
+      {
+        "over": 211400,
+        "up_to": 403550,
+        "rate": 0.24
+      },
+      {
+        "over": 403550,
+        "up_to": 512450,
+        "rate": 0.32
+      },
+      {
+        "over": 512450,
+        "up_to": 768700,
+        "rate": 0.35
+      },
+      {
+        "over": 768700,
+        "up_to": null,
+        "rate": 0.37
+      }
+    ],
+    "head_of_household": [
+      {
+        "over": 0,
+        "up_to": 17700,
+        "rate": 0.1
+      },
+      {
+        "over": 17700,
+        "up_to": 67450,
+        "rate": 0.12
+      },
+      {
+        "over": 67450,
+        "up_to": 105700,
+        "rate": 0.22
+      },
+      {
+        "over": 105700,
+        "up_to": 201750,
+        "rate": 0.24
+      },
+      {
+        "over": 201750,
+        "up_to": 256200,
+        "rate": 0.32
+      },
+      {
+        "over": 256200,
+        "up_to": 640600,
+        "rate": 0.35
+      },
+      {
+        "over": 640600,
+        "up_to": null,
+        "rate": 0.37
+      }
+    ]
+  },
+  "long_term_capital_gains_0_and_15_percent_upper_limits": {
+    "single": [
+      49450,
+      545500
+    ],
+    "mfj": [
+      98900,
+      613700
+    ],
+    "hoh": [
+      66200,
+      579600
+    ]
+  },
+  "niit_threshold": {
+    "single": 200000,
+    "hoh": 200000,
+    "mfj": 250000
+  },
+  "additional_medicare_threshold": {
+    "single": 200000,
+    "hoh": 200000,
+    "mfj": 250000
+  },
+  "social_security_wage_base": 184500,
+  "fica": {
+    "social_security_rate": 0.062,
+    "medicare_rate": 0.0145,
+    "additional_medicare_rate": 0.009
+  },
+  "retirement": {
+    "k401_limit": 24500,
+    "k401_catch_up": 8000,
+    "k401_catch_up_age_60_63": 11250,
+    "ira_limit": 7500,
+    "ira_catch_up": 1100
+  },
+  "gift_tax_annual_exclusion": 19000,
+  "estate_tax_exemption": 15000000,
+  "amt": {
+    "exemption": {
+      "single": 90100,
+      "hoh": 90100,
+      "mfj": 140200,
+      "mfs": 70100
+    },
+    "phaseout_starts": {
+      "single": 500000,
+      "hoh": 500000,
+      "mfj": 1000000,
+      "mfs": 500000
+    },
+    "rate_28_percent_starts": {
+      "single": 244500,
+      "hoh": 244500,
+      "mfj": 244500,
+      "mfs": 122250
+    }
+  },
+  "irs_underpayment_interest_rates": {
+    "2026Q1": 0.07,
+    "2026Q2": 0.06,
+    "2026Q3": 0.07,
+    "2026Q4": 0.07,
+    "2027Q1": 0.08
+  }
+}
