@@ -17,6 +17,7 @@ This is the data behind the free calculators at **[LawCalculators.com](https://l
 | [`data/state-legal-and-tax-rules-2026.csv`](data/state-legal-and-tax-rules-2026.csv) | Per state: top income tax rate, sales tax, average local sales tax, effective property tax, transfer tax, child support guideline model, alimony statute, comparative fault rule, estate tax exemption |
 | [`data/car-accident-fault-rules-by-state-2026.csv`](data/car-accident-fault-rules-by-state-2026.csv) | Contributory / comparative negligence rule for each state, the fault bar, worked examples and the statute |
 | [`data/estate-inheritance-tax-by-state-2026.csv`](data/estate-inheritance-tax-by-state-2026.csv) | 2026 state estate tax exemptions and rates, and inheritance tax rates |
+| [`data/take-home-pay-by-state-2026.csv`](data/take-home-pay-by-state-2026.csv) | 2026 take-home pay on $40,000, $60,000 and $100,000 salaries (single filer) in every state, with state income tax, state payroll deductions and rank. Write-up: [Take-Home Pay by State 2026](https://lawcalculators.com/blog/take-home-pay-by-state-2026/) |
 
 Brackets use `over` / `up_to` / `rate`; `up_to: null` means no upper limit. Rates are decimals (`0.0575` = 5.75%).
 
