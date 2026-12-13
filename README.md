@@ -1,5 +1,7 @@
 # U.S. Legal and Tax Data 2026 (50 states + DC)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162711.svg)](https://doi.org/10.5281/zenodo.25162711)
+
 Free, machine-readable 2026 tax and legal rules for every U.S. state and DC, in JSON and CSV.
 
 This is the data behind the free calculators at **[LawCalculators.com](https://lawcalculators.com/)**: the [income tax calculator](https://lawcalculators.com/income-tax-calculator/), [paycheck calculator](https://lawcalculators.com/paycheck-calculator/), [child support calculator](https://lawcalculators.com/child-support-calculator/), [car accident calculator](https://lawcalculators.com/car-accident-calculator/) and [estate tax calculator](https://lawcalculators.com/estate-tax-calculator/).
@@ -52,3 +54,8 @@ Data licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creat
 ```
 LawCalculators.com (2026). U.S. Legal and Tax Data 2026 (50 states + DC). https://lawcalculators.com/
 ```
+
+
+## Cite
+
+Bajwa, J. H. (2026). *U.S. Legal and Tax Reference Data 2026* (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25162711
